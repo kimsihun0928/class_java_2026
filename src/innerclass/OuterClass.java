@@ -1,0 +1,16 @@
+package innerclass;
+
+public class OuterClass {
+
+    private static  int num = 10;
+
+
+    // 클래스 타입 안 내부에 또 클래스 선언 (중첩 클래스) // 인스턴스 내부 클래스
+    static class InnerClass {
+
+        public void display() {
+            System.out.println("num : " + num);
+        }
+    }
+
+} // end of outer class
