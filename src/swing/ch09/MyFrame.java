@@ -120,8 +120,3 @@ public class MyFrame extends JFrame {
         new MyFrame();
     }
 }
-
-
-// 왼쪽 방향키 누를때 L 사진이 -10 움직이기
-// 오른쪽 방향키 누를때 R 사진이 +10 움직이기
-// L 사진이었다가 오른쪽 방향키 누르면 L사진 삭제되고 R사진?
