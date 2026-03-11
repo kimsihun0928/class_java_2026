@@ -36,7 +36,7 @@ public class ColorChangeFrame extends JFrame implements ActionListener {
     }
 
     private void addEventListener() {
-        // JButtion 클래스 내에 만들어져 있는 메서드이다.
+        // JButton 클래스 내에 만들어져 있는 메서드이다.
         // this 는 ActionListener 타입으로 바라볼 수 있다.
         // --> // 1. 이벤트 리스너 등록
         button1.addActionListener(this);
