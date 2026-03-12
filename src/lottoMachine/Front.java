@@ -80,5 +80,8 @@ public class Front extends JFrame implements ActionListener {
 
     public static void main(String[] args) {
         new Front();
+        String str = "gee";
+        str = "sss";
+        System.out.println(str);
     }
 }
